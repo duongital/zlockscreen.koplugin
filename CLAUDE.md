@@ -28,7 +28,7 @@ The plugin consists of the following files:
 - `main.lua` - Core plugin implementation and monkey patching logic
 - `screen_top.lua` - Top half widget (quote display)
 - `screen_bottom.lua` - Bottom half widget (greeting and date)
-- `quotes.lua` - Quote data
+- `scripts/quotes.lua` - Quote data
 
 ### Core Mechanism: Monkey Patching
 

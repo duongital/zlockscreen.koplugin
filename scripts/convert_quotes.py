@@ -9,7 +9,7 @@ def escape_lua_string(s):
 
 def main():
     # Max characters for half a Kindle screen (roughly 10-12 lines at ~45 chars/line)
-    MAX_QUOTE_LENGTH = 500
+    MAX_QUOTE_LENGTH = 400
 
     quotes = []
 

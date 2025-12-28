@@ -15,7 +15,7 @@ local VerticalGroup = require("ui/widget/verticalgroup")
 local logger = require("logger")
 
 -- Load quotes and screen components
-local quotes = require("quotes")
+local quotes = require("scripts/quotes")
 local ScreenTop = require("screen_top")
 local ScreenBottom = require("screen_bottom")
 
